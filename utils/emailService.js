@@ -14,7 +14,8 @@ const createTransporter = () => {
 
     port: parseInt(process.env.EMAIL_PORT) || 587,
 
-    secure: false, // true for 465, false for other ports
+    secure: false, 
+    requireTLS: true,// true for 465, false for other ports
 
     auth: {
 
